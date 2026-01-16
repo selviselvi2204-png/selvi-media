@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Media Pembelajaran</title>
+</head>
+<body style="margin:0;">
+  <script>
+    window.location.href = "story.html";
+  </script>
+</body>
+</html>
